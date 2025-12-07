@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenShop</title>
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="./style/main.css">
+</head>
+
+<body>
+    <div class="navbar">
+        <div class="container">
+            <div class="navbar-container">
+                <div class="navbar-logo">
+                    <a class="navbar-link-logo" href="./index.html"><img src="./img/Logo.png" alt="Logo"></a>
+                </div>
+                <div class="navbar-links">
+                    <ul class="navbar-list">
+                        <li class="navbar-item">
+                            <a class="navbar-item-link" href="index.html">Home</a>
+                        </li>
+                        <li class="navbar-item">
+                            <a class="navbar-item-link" href="shop.html">Shop</a>
+                        </li>
+                        <li class="navbar-item">
+                            <a class="navbar-item-link" href="care.html">Plant Care</a>
+                        </li>
+                        <li class="navbar-item">
+                            <a class="navbar-item-link" href="blog.html">Blogs</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="navbar-button">
+                    <img src="./img/search.png" alt="search">
+                    <img src="./img/korzinka.png" alt="shop">
+                    <button class="navbar-button-item button-27">Login</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="hero">
+        <div class="container">
+            <div class="hero-container">
+                <div class="hero-titles" data-aos="fade-right" data-aos-duration="1400">
+                    <p class="hero-title">Welcome to GreenShop</p>
+                    <h1 class="hero-text">Let’s Make a <br>Better <span class="hero-text1">Planet</span>
+                    </h1>
+                    <p class="hero-info">We are an online plant shop offering a wide range of cheap and trendy plants.
+                        Use <br>
+                        our plants to create an unique Urban Jungle. Order your favorite plants!</p>
+                    <button class="button-27 hero-button">Shop Now</button>
+                </div>
+
+
+                <div class="dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+
+
+                <img data-aos="fade-left" data-aos-duration="1200" src="./img/hero.png" alt="">
+
+            </div>
+        </div>
+    </div>
+    <div class="products">
+        <div class="container">
+            <div class="products-container">
+                <div class="sidebar" data-aos="fade-right" data-aos-duration="1400">
+                    <h3>Categories</h3>
+                    <ul class="sidebar-ul">
+                        <li class="sidebar-item">
+                            <span>House Plants</span><span class="sidebar-item-span">(33)</span>
+                        </li>
+                        <li class="sidebar-item">
+                            <span> Potter Plants</span> <span class="sidebar-item-span">(23)</span>
+                        </li>
+                        <li class="sidebar-item">
+                            <span>Seeds</span> <span class="sidebar-item-span">(21)</span>
+                        </li>
+                        <li class="sidebar-item">
+                            <span>Small Plants</span><span class="sidebar-item-span">(39)</span>
+                        </li>
+                        <li class="sidebar-item">
+                            <span>Big Plants</span> <span class="sidebar-item-span">(73)</span>
+                        </li>
+                        <li class="sidebar-item">
+                            <span>Succulents</span> <span class="sidebar-item-span">(17)</span>
+                        </li>
+                        <li class="sidebar-item">
+                            <span>Terrariums</span><span class="sidebar-item-span">(19)</span>
+                        </li>
+                        <li class="sidebar-item">
+                            <span>Gardening</span><span class="sidebar-item-span">(18)</span>
+                        </li>
+                        <li class="sidebar-item">
+                            <span>Accessories</span><span class="sidebar-item-span">(18)</span>
+                        </li>
+                    </ul>
+                    <h3>Price Range</h3>
+                    <input class="sidebar-range" type="range" min="10" max="200" value="50">
+                    <p class="sidebar-text">Price: <span class="sidebar-value">$39-$1230</span></p>
+                    <button class="sidebar-btn button-27">Filter</button>
+
+                    <h3>Size</h3>
+                    <ul class="sidebar-ul">
+                        <li class="sidebar-item"><span>Small</span><span class="sidebar-item-span">(119)</span></li>
+                        <li class="sidebar-item"><span>Medium</span><span class="sidebar-item-span">(86)</span></li>
+                        <li class="sidebar-item"><span>Large</span><span class="sidebar-item-span">(78)</span></li>
+                    </ul>
+                    <div class="sidebar-sale">
+                        <img class="sidebar-sale-text" src="./img/Super Sale.png" alt="">
+                        <h2>UP TO 75% OFF</h2>
+                        <img class="sidebar-sale-photo" src="./img/super-sale-photo.png" alt="">
+                    </div>
+                </div>
+                <div class="products-menu" data-aos="fade-left" data-aos-duration="1200">
+                    <div class="top-bar">
+                        <div class="tabs">
+                            <span class="tab">All Plants</span>
+                            <span class="tab">New Arrivals</span>
+                            <span class="tab">Sale</span>
+                        </div>
+                    </div>
+                    <div class="sorting">
+                        Sort by:
+                        <select>
+                            <option value="default">Default sorting</option>
+                            <option value="low">Price: Low to High</option>
+                            <option value="high">Price: High to Low</option>
+                        </select>
+                    </div>
+                    <div class="product-cards" data-aos="fade-left" data-aos-duration="1200">
+                        <div class="product-card">
+                            <img class="product-card-img" src="./img/product-1.png" alt="">
+                            <div class="product-card-text">
+                                <p class="product-card-name">Barberton Daisy</p>
+                                <p class="product-card-price">$119.00</p>
+                            </div>
+                        </div>
+                        <div class="product-card">
+                            <img class="product-card-img" src="./img/product-2.png" alt="">
+                            <div class="product-card-text">
+                                <p class="product-card-name">Angel Wing Begonia</p>
+                                <p class="product-card-price">$169.00</p>
+                            </div>
+                        </div>
+                        <div class="product-card">
+                            <img class="product-card-img" src="./img/product-3.png" alt="">
+                            <div class="product-card-text">
+                                <p class="product-card-name">African Violet</p>
+                                <p class="product-card-price">$199.00</p>
+                            </div>
+                        </div>
+                        <div class="product-card">
+                            <img class="product-card-img" src="./img/product-4.png" alt="">
+                            <div class="product-card-text">
+                                <p class="product-card-name">Beach Spider Lily</p>
+                                <p class="product-card-price">$129.00</p>
+                            </div>
+                        </div>
+                        <div class="product-card">
+                            <img class="product-card-img" src="./img/product-5.png" alt="">
+                            <div class="product-card-text">
+                                <p class="product-card-name">Blushing Bromeliad</p>
+                                <p class="product-card-price">$139.00</p>
+                            </div>
+                        </div>
+                        <div class="product-card">
+                            <img class="product-card-img" src="./img/product-6.png" alt="">
+                            <div class="product-card-text">
+                                <p class="product-card-name">Aluminum Plant</p>
+                                <p class="product-card-price">$179.00</p>
+                            </div>
+                        </div>
+                        <div class="product-card">
+                            <img class="product-card-img" src="./img/product-7.png" alt="">
+                            <div class="product-card-text">
+                                <p class="product-card-name">Bird's Nest Fern</p>
+                                <p class="product-card-price">$99.00</p>
+                            </div>
+                        </div>
+                        <div class="product-card">
+                            <img class="product-card-img" src="./img/product-8.png" alt="">
+                            <div class="product-card-text">
+                                <p class="product-card-name">Broadleaf Lady Palm</p>
+                                <p class="product-card-price">$59.00</p>
+                            </div>
+                        </div>
+                        <div class="product-card">
+                            <img class="product-card-img" src="./img/product-9.png" alt="">
+                            <div class="product-card-text">
+                                <p class="product-card-name">Chinese Evergreen</p>
+                                <p class="product-card-price">$39.00</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <div class="pages">
+        <div class="container">
+            <div class="pages-container" data-aos="fade-left" data-aos-duration="1200">
+                <button class="pages-button">1</button>
+                <button class="pages-button">2</button>
+                <button class="pages-button">3</button>
+                <button class="pages-button">></button>
+            </div>
+        </div>
+    </div>
+    <div class="middle">
+        <div class="container">
+            <div class="middle-contanier" data-aos="fade-right" data-aos-duration="1400">
+                <div class="middle-card">
+                    <img class="middle-card-item" src="./img/Ellipse 7.png" alt="">
+                    <img class="middle-card-item" src="./img/Ellipse 8.png" alt="">
+                    <img class="middle-card-img" src="./img/product-5.png" alt="">
+                    <div class="middle-card-texts">
+                        <h3 class="middle-card-name">Summer cactus <br> & succulents</h3>
+                        <p class="middle-card-info">We are an online plant shop offering a wide range of cheap and
+                            trendy plants</p>
+                        <button class="middle-card-button button-27">Find More</button>
+                    </div>
+                </div>
+                <div class="middle-card" data-aos="fade-left" data-aos-duration="1400">
+                    <img class="middle-card-img" src="./img/product-3.png" alt="">
+                    <div class="middle-card-texts">
+                        <h3 class="middle-card-name">Styling Trends <br> & much more</h3>
+                        <p class="middle-card-info">We are an online plant shop offering a wide range of cheap and
+                            trendy plants</p>
+                        <button class="middle-card-button button-27">Find More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="blog-posts">
+        <div class="container">
+            <div class="blog-posts-container">
+                <h1 class="blog-posts-item" data-aos="fade-right" data-aos-duration="1400">Our Blog Posts</h1>
+                <p class="blog-posts-text" data-aos="fade-left" data-aos-duration="1400">We are an online plant shop
+                    offering a wide range of cheap and trendy plants. </p>
+            </div>
+        </div>
+    </div>
+    <div class="posts">
+        <div class="container">
+            <div class="posts-container">
+                <div class="marquee">
+                    <div class="track">
+                        <div class="posts-cards">
+                            <div class="posts-card">
+                                <img class="posts-card-img" src="./img/posts-1.png" alt="">
+                                <p class="posts-card-date">September 12 I Read in 6 minutes</p>
+                                <h3 class="posts-card-name">Cactus & Succulent <br> Care Tips</h3>
+                                <p class="posts-card-info">Cacti are succulents are easy care <br> plants for any home
+                                    or
+                                    patio.</p>
+                                <a class="posts-card-item">Read More</a>
+                            </div>
+
+                            <div class="posts-card">
+                                <img class="posts-card-img" src="./img/posts-2.png" alt="">
+                                <p class="posts-card-date">September 13 I Read in 2 minutes</p>
+                                <h3 class="posts-card-name">Top 10 Succulents for <br> Your Home</h3>
+                                <p class="posts-card-info">Best in hanging baskets. Prefers <br> medium to high light.
+                                </p>
+                                <a class="posts-card-item">Read More</a>
+                            </div>
+
+                            <div class="posts-card">
+                                <img class="posts-card-img" src="./img/posts-3.png" alt="">
+                                <p class="posts-card-date">September 15 I Read in 3 minutes</p>
+                                <h3 class="posts-card-name">Cacti & Succulent <br> Care Tips</h3>
+                                <p class="posts-card-info">Cacti and succulents thrive in <br> containers and because
+                                    most
+                                    are..</p>
+                                <a class="posts-card-item">Read More</a>
+                            </div>
+
+                            <div class="posts-card">
+                                <img class="posts-card-img" src="./img/posts-4.png" alt="">
+                                <p class="posts-card-date">September 15 I Read in 2 minutes</p>
+                                <h3 class="posts-card-name">Best Houseplants <br> Room by Room</h3>
+                                <p class="posts-card-info">The benefits of houseplants are <br> endless. In addition
+                                    to..
+                                </p>
+                                <a class="posts-card-item">Read More</a>
+                            </div>
+
+                            <div class="posts-card">
+                                <img class="posts-card-img" src="./img/posts-1.png" alt="">
+                                <p class="posts-card-date">September 12 I Read in 6 minutes</p>
+                                <h3 class="posts-card-name">Cactus & Succulent <br> Care Tips</h3>
+                                <p class="posts-card-info">Cacti are succulents are easy care <br> plants for any home
+                                    or
+                                    patio.</p>
+                                <a class="posts-card-item">Read More</a>
+                            </div>
+
+                            <div class="posts-card">
+                                <img class="posts-card-img" src="./img/posts-2.png" alt="">
+                                <p class="posts-card-date">September 13 I Read in 2 minutes</p>
+                                <h3 class="posts-card-name">Top 10 Succulents for <br> Your Home</h3>
+                                <p class="posts-card-info">Best in hanging baskets. Prefers <br> medium to high light.
+                                </p>
+                                <a class="posts-card-item">Read More</a>
+                            </div>
+
+                            <div class="posts-card">
+                                <img class="posts-card-img" src="./img/posts-3.png" alt="">
+                                <p class="posts-card-date">September 15 I Read in 3 minutes</p>
+                                <h3 class="posts-card-name">Cacti & Succulent <br> Care Tips</h3>
+                                <p class="posts-card-info">Cacti and succulents thrive in <br> containers and because
+                                    most
+                                    are..</p>
+                                <a class="posts-card-item">Read More</a>
+                            </div>
+
+                            <div class="posts-card">
+                                <img class="posts-card-img" src="./img/posts-4.png" alt="">
+                                <p class="posts-card-date">September 15 I Read in 2 minutes</p>
+                                <h3 class="posts-card-name">Best Houseplants <br> Room by Room</h3>
+                                <p class="posts-card-info">The benefits of houseplants are <br> endless. In addition
+                                    to..
+                                </p>
+                                <a class="posts-card-item">Read More</a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+    <div class="services">
+        <div class="container">
+            <div class="services-container">
+                <div class="services-cards">
+                    <div class="services-card">
+                        <div class="img">
+
+                            <img class="services-img" src="img/./services-1.1.png" alt="">
+                            <img class="services-img-2" src="./img/services-1.2.png" alt="">
+                        </div>
+                        <h3 class="services-card-name first">Garden Care</h3>
+                        <p class="services-card-info">We are an online plant shop offering a wide range of cheap and
+                            trendy plants.</p>
+                    </div>
+
+                    <div class="services-card">
+                        <img src="img//services-2.png" alt="">
+                        <h3 class="services-card-name">Plant Renovation</h3>
+                        <p class="services-card-info">We are an online plant shop offering a wide range of cheap and
+                            trendy plants.</p>
+                    </div>
+
+                    <div class="services-card">
+                        <img src="img/services-3.png" alt="">
+                        <h3 class="services-card-name">Watering Graden</h3>
+                        <p class="services-card-info">We are an online plant shop offering a wide range of cheap and
+                            trendy plants.</p>
+                    </div>
+
+                </div>
+                <div class="services-join">
+                    <h3 class="services-join-text">Would you like to join newsletters?</h3>
+
+                    <div class="services-join-input">
+                        <input type="email" placeholder="enter your email address...">
+                        <button class="services-join-button button-27">Join</button>
+                    </div>
+
+                    <p class="services-join-info">
+                        We usually post offers and challenges in newsletter. We're your online houseplant
+                        destination. We offer a wide range of houseplants and accessories shipped directly
+                        from our (green)house to yours!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="info">
+        <div class="container">
+            <div class="info-container">
+                <img class="info-logo" src="./img/Logo.png" alt="">
+                <div class="info-location">
+                    <img class="info-location-img" src="./img/Location.png" alt="">
+                    <p class="info-location-text">70 West Buckingham Ave <br> Farmingdale, NY 11735</p>
+                </div>
+                <div class="info-message">
+                    <img class="info-message-img" src="./img/Message.png" alt="">
+                    <p class="info-message-text">contact@greenshop.com</p>
+                </div>
+                <div class="info-number">
+                    <img class="info-number-img" src="./img/Calling.png" alt="">
+                    <p class="info-number-text">+88 01911 717 490</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <ul class="footer-link">
+                    <h4 class="footer-link-name">My Account</h4>
+                    <li class="footer-link-item">My Account</li>
+                    <li class="footer-link-item">Our stores</li>
+                    <li class="footer-link-item">Contact us</li>
+                    <li class="footer-link-item">Career</li>
+                    <li class="footer-link-item">Specials</li>
+                </ul>
+
+                <ul class="footer-link">
+                    <h4 class="footer-link-name">Help & Guide</h4>
+                    <li class="footer-link-item">Help Center</li>
+                    <li class="footer-link-item">How to Buy</li>
+                    <li class="footer-link-item">Shipping & Delivery</li>
+                    <li class="footer-link-item">Product Policy</li>
+                    <li class="footer-link-item">How to Return</li>
+                </ul>
+
+                <ul class="footer-link">
+                    <h4 class="footer-link-name">Categories</h4>
+                    <li class="footer-link-item">House Plants</li>
+                    <li class="footer-link-item">Potter Plants</li>
+                    <li class="footer-link-item">Seeds</li>
+                    <li class="footer-link-item">Small Plants</li>
+                    <li class="footer-link-item">Accessories</li>
+                </ul>
+
+                <ul class="footer-link">
+                    <h4 class="footer-link-name">Social Media</h4>
+                    <div class="icons">
+                        <button class="footer-social-button">
+                            <img class="footer-social-img" src="./img/Facebook.png" alt="">
+                        </button>
+                        <button class="footer-social-button">
+                            <img class="footer-social-img" src="./img/Instagram.png" alt="">
+                        </button>
+                        <button class="footer-social-button">
+                            <img class="footer-social-img" src="./img/Twitter.png" alt="">
+                        </button>
+                        <button class="footer-social-button">
+                            <img class="footer-social-img" src="./img/Linkedin.png" alt="">
+                        </button>
+                        <button class="footer-social-button">
+                            <img class="footer-social-img" src="./img/Union.png" alt="">
+                        </button>
+
+                    </div>
+
+                    <h4 class="footer-link-name">We accept</h4>
+                    <img class="footer-pay" src="./img/PayPal.png" alt="PayPal">
+                    <img class="footer-pay" src="./img/Mastercard-logo.png" alt="MasterCard">
+                    <img class="footer-pay" src="./img/visa.png" alt="Visa">
+                    <img class="footer-pay" src="./img/american-express.png" alt="American-Express">
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="./js/main.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>
